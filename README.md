@@ -1,4 +1,4 @@
-I design and ship focused web products, iOS apps and books.
+I design and ship focused web products and iOS apps.
 
 ## Websites
 
@@ -32,30 +32,5 @@ All five are live on the App Store.
 ## In development
 
 - [Truesquare: Construction Calc](https://truesquare-app.vercel.app) - Feet-inch-fraction construction calculator for the trades, with stairs, rafters, concrete, a running tape and PDF job sheets, in English and Spanish.
-
-## Books
-
-These titles are live on Amazon.
-
-- [Einbürgerungstest 2026/2027 und Test Leben in Deutschland](https://www.amazon.de/dp/B0GZB1S646) - Kindle and [paperback](https://www.amazon.de/dp/B0HT7PV9LH) on Amazon.de. German citizenship test and Life in Germany exam prep, in German.
-- [Sportbootführerschein Binnen 2026/2027](https://www.amazon.de/dp/B0GX34W92W) - Kindle on Amazon.de. Exam prep for the German inland recreational boat licence (SBF Binnen), in German.
-- [Sportbootführerschein See 2026/2027](https://www.amazon.de/dp/B0HP3N8YKS) - Kindle on Amazon.de. Exam prep for the German coastal recreational boat licence (SBF See), in German.
-- [Test Permiso B 2026/2027](https://www.amazon.es/dp/B0H96JS7QC) - Kindle on Amazon.es. Spanish car driving-licence (Permiso B) theory test, in Spanish.
-- [Estimulación cognitiva para personas mayores](https://www.amazon.es/dp/B0HT81ZQVX) - Paperback on Amazon.es. Large-print brain-training exercises for older adults, in Spanish.
-- [Wykreślanki dla dorosłych. Duża czcionka](https://www.amazon.pl/dp/B0HT46JYK7) - Paperback on Amazon.pl. Large-print word search puzzles, in Polish (Lettrino).
-- [Woordzoeker voor volwassenen. Grote letters](https://www.amazon.nl/dp/B0HT48MBJJ) - Paperback on Amazon.nl. Large-print word search puzzles, in Dutch (Lettrino).
-
-### Coming soon
-
-Sunday 6 December 2026 (no store links yet):
-
-- FAA Part 107 Remote Pilot Study Guide 2026-2027 - paperback and Kindle. US drone remote-pilot exam prep, in English.
-- Test Permiso B 2026/2027 - paperback of the already-live Spanish driving-licence Kindle book.
-- Quiz Patente B 2026/2027 - Kindle. Italian car driving-licence theory test, in Italian.
-
-Sunday 13 December 2026 (no store links yet):
-
-- Sportbootführerschein See 2026/2027 - paperback of the already-live German coastal boat-licence Kindle book.
-- Mots mêlés pour adultes - large-print word search paperback, in French (Lettrino).
 
 Built with Grok Bot, SwiftUI, TypeScript and Supabase.
