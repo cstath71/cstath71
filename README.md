@@ -29,4 +29,8 @@ All five are live on the App Store.
 - [Landinglog: Pilot Logbook](https://landinglog-app.vercel.app) - Pilot logbook app.
 - [Roadclaim: Mileage Tracker](https://roadclaim-app.vercel.app) - Mileage tracking app.
 
+## In development
+
+- [Truesquare: Construction Calc](https://truesquare-app.vercel.app) - Feet-inch-fraction construction calculator for the trades, with stairs, rafters, concrete and a printable tape, in English and Spanish.
+
 Built with Grok Bot, SwiftUI, TypeScript and Supabase.
