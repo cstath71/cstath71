@@ -27,6 +27,6 @@ All five are live on the App Store.
 ## Coming soon (in App Store review)
 
 - [Landinglog: Pilot Logbook](https://landinglog-app.vercel.app) - Pilot logbook app.
-- Roadclaim: Mileage Tracker - Mileage tracking app.
+- [Roadclaim: Mileage Tracker](https://roadclaim-app.vercel.app) - Mileage tracking app.
 
 Built with Grok Bot, SwiftUI, TypeScript and Supabase.
